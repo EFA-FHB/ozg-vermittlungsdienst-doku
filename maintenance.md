@@ -23,7 +23,8 @@ Weitere wichtige Hinweise zur Erstellung von eForms finden Sie in der von [KoSIT
 
 | System                                               | vorhanden seit    | voraussichtliche Behebung | Fehler                                                                    | Status                       |
 |------------------------------------------------------|-------------------|---------------------------|---------------------------------------------------------------------------|------------------------------|
-| TED Preview                                          | 16. November 2026 | Seitens TED liegen keine Angaben vor | Außer Betrieb                                                             | In Arbeit                    |
+| TED Preview                                          | 27. November 2026 | Seitens TED liegen keine Angaben vor | Die Stoppfunktion ist derzeit beeinträchtigt                                       | In Arbeit                    |
+| TED Preview                                          | 16. November 2026 | Seitens TED liegen keine Angaben vor | Außer Betrieb                                                             | Behoben am 27.11.2026        |
 | Produktion: OpenData API des Bekanntmachungsservices | 06. November 2026 | 10. November 2026         | Infrastrukturstörung: Der tägliche Datenexport ist derzeit beeinträchtigt | Behoben am 11. November 2026 |
 
 ## Hinweise
