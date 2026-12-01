@@ -7,7 +7,7 @@ title: SVS Integration
 
 # Service Vergabestatistik Integration
 
-Der Service Vergabestatistik (SVS) ist eine Komponente des Datenservice Öffentlicher Einkauf (DÖE). Mittels des SVS können Statistikmeldungen basierend auf eForms-Vergabebekanntmachungen automatisch erstellt und über den DÖE an das Statistische Bundesamt übertragen werden.
+Der Service Vergabestatistik (SVS) ist eine Komponente des Datenservice Öffentlicher Einkauf (DÖE). Mittels des SVS können Statistikmeldungen seit Mitte 2026 basierend auf eForms-Vergabebekanntmachungen automatisch erstellt und über den DÖE an das Statistische Bundesamt übertragen werden.
 
 ![svs-integration](/documentation/images/svs_integration.png)
 
