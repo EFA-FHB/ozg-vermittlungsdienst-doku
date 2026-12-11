@@ -21,11 +21,12 @@ Weitere wichtige Hinweise zur Erstellung von eForms finden Sie in der von [KoSIT
 
 ## Bekannte Bugs und Störungen der letzten Monate
 
-| System                                               | vorhanden seit    | voraussichtliche Behebung | Fehler                                                                    | Status                       |
-|------------------------------------------------------|-------------------|---------------------------|---------------------------------------------------------------------------|------------------------------|
-| TED Preview                                          | 27. November 2026 | Seitens TED liegen keine Angaben vor | Die Stoppfunktion ist derzeit beeinträchtigt                                       | In Arbeit                    |
-| TED Preview                                          | 16. November 2026 | Seitens TED liegen keine Angaben vor | Außer Betrieb                                                             | Behoben am 27.11.2026        |
-| Produktion: OpenData API des Bekanntmachungsservices | 06. November 2026 | 10. November 2026         | Infrastrukturstörung: Der tägliche Datenexport ist derzeit beeinträchtigt | Behoben am 11. November 2026 |
+| System                                                           | vorhanden seit    | voraussichtliche Behebung | Fehler                                                                    | Status                       |
+|------------------------------------------------------------------|-------------------|-----------------------|---------------------------------------------------------------------------|------------------------------|
+| RSS Feed Schnittstelle - https://service.bund.de/ausschreibungen | 7. Dezember 2026  | Derzeit nicht bekannt | RSS Feed Schittstelle ist nicht erreichbar                                | In Arbeit                    |
+| TED Preview                                                      | 27. November 2026 | Seitens TED liegen keine Angaben vor | Die Stoppfunktion ist derzeit beeinträchtigt                              | Behoben am 01.12.2026        |
+| TED Preview                                                      | 16. November 2026 | Seitens TED liegen keine Angaben vor | Außer Betrieb                                                             | Behoben am 27.11.2026        |
+| Produktion: OpenData API des Bekanntmachungsservices             | 06. November 2026 | 10. November 2026     | Infrastrukturstörung: Der tägliche Datenexport ist derzeit beeinträchtigt | Behoben am 11. November 2026 |
 
 ## Hinweise
 
