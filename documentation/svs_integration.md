@@ -19,9 +19,9 @@ Der Service wird automatisch genutzt, wenn die an den Vermittlungsdienst des DÖ
 
 ## Welchen Mehrwert bietet der Service Vergabestatistik (SVS)?
 #### Fachliche Entlastung und Compliance
-* Vorgefertigte Transformations‑Logik und Algorithmen, abgestimmt mit dem Statistischen Bundesamt (StBA)  
-* Fachliche Änderungen werden vollständig innerhalb der Verwaltung geklärt und im Service umgesetzt  
-* Minimiertes Risiko fachlicher Fehlinterpretationen und veralteter Regelstände
+* Vorgefertigte Transformations‑Logik und Algorithmen, abgestimmt mit dem Statistischen Bundesamt (StBA).
+* Fachliche Änderungen werden vollständig innerhalb der Verwaltung geklärt und im Service umgesetzt.
+* Minimiertes Risiko fachlicher Fehlinterpretationen und veralteter Regelstände.
 
 #### Technische und wirtschaftliche Vorteile 
 * Der Datenservice liefert die Umsetzung der VergStatVO als Service.
