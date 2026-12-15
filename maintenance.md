@@ -41,4 +41,3 @@ Die Preview-Umgebung ist ausschließlich zwischen 06:00 bis 20:00 Uhr erreichbar
 | Produktion | Bekanntmachungsservice und Vermittlungsdienst | 19/20. Oktober 2026 |           | Infrastrukturstörung |
 | Preview und Staging                                      | DÖE exkl. BKMS | 07. September 2026  | 10:00-11:00 | Wartungsarbeiten beim DÖE: Sollte es nach den Wartungsarbeiten zu einem 401 Unauthorized kommen, bitte einen neuen Access Token anfordern bzw. die Anmeldung/Token-Aktualisierung erneut durchführen. |
 | Produktion                                               | TED Publication API                                  | 27. August 2026     | 06:30-09:30           | Wartungsarbeiten bei TED: Publication API in der produktiven Umgebung wird vorübergehend nicht verfügbar sein                                                                           |
-
