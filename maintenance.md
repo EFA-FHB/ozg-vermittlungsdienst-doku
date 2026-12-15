@@ -23,6 +23,7 @@ Weitere wichtige Hinweise zur Erstellung von eForms finden Sie in der von [KoSIT
 
 | System                                                           | vorhanden seit    | voraussichtliche Behebung | Fehler                                                                    | Status                       |
 |------------------------------------------------------------------|-------------------|-----------------------|---------------------------------------------------------------------------|------------------------------|
+| TED Produktion API                                               | 14. Dezember 2026 | Seitens TED liegen keine Angaben vor | Die Einlieferung an TED ist derzeit beeinträchtigt                        | In Arbeit        |
 | RSS Feed Schnittstelle - https://service.bund.de/ausschreibungen | 7. Dezember 2026  | Derzeit nicht bekannt | RSS Feed Schittstelle ist nicht erreichbar                                | In Arbeit                    |
 | TED Preview                                                      | 27. November 2026 | Seitens TED liegen keine Angaben vor | Die Stoppfunktion ist derzeit beeinträchtigt                              | Behoben am 01.12.2026        |
 | TED Preview                                                      | 16. November 2026 | Seitens TED liegen keine Angaben vor | Außer Betrieb                                                             | Behoben am 27.11.2026        |
