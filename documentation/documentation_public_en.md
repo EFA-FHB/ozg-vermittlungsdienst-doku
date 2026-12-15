@@ -6,7 +6,7 @@ title: Documentation
  
 - [Connection to the Vermittlungsdienst](Connection_to_mediator.md)
 - [Supported eForms versions](eForms_support.md)
-- [Service Vergabestatistik Integration](integration_svs.md)
+- [Service Vergabestatistik Integration](svs_integration.md)
 
 Further information is available after registration.
 
