@@ -101,7 +101,7 @@ tr.divider td {
       <td style="color:#00488b;">02.12.2026</td>
       <td style="color:#DAA520;">02.12.2026</td>
       <td style="color:#07702D;">15.12.2026</td>
-      <td>SDK-DE 1.15 wird akzeptiert.</td>
+      <td>siehe https://gitlab.opencode.de/OC000008125155/SDK-eforms-de</td>
     </tr>
     <tr>
       <td><a class="external-link" href="https://www.oeffentlichevergabe.de" rel="nofollow">Bekanntmachungsservice</a></td>
