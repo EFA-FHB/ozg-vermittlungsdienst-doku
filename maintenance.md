@@ -1,5 +1,3 @@
-Die Links zu allen Services in den verschiedenen Umgebungen finden Sie auf der Seite [Verfügbare Systemumgebungen](/documentation/Development_environments).
-
 - [Hinweise für Fachverfahrenshersteller](#hinweise-für-fachverfahrenshersteller)
 - [Anstehende Wartungsfenster](#anstehende-wartungsfenster)
 - [Bekannte Bugs und Störungen der letzten Monate](#bekannte-bugs-und-störungen-der-letzten-monate)
@@ -14,20 +12,15 @@ Weitere wichtige Hinweise zur Erstellung von eForms finden Sie in der von [KoSIT
 
 ## Anstehende Wartungsfenster
 
-| Umgebung               | System | Datum               | Zeit        | Kommentar                              |
-|------------------------|-----|---------------------|-------------|----------------------------------------|
-|-----------------------------------------------|------------------|---------------------------|----------------------|---------|
-
+| Umgebung    | System              | Datum           | Zeit        | Kommentar                                                                                                     |
+|-------------|---------------------|-----------------|-------------|---------------------------------------------------------------------------------------------------------------|
+| Produktion | TED Publication API | 27. August 2026 | 06:30-09:30 | Wartungsarbeiten bei TED: Publication API in der produktiven Umgebung wird vorübergehend nicht verfügbar sein |
 
 ## Bekannte Bugs und Störungen der letzten Monate
 
-| System                                                           | vorhanden seit    | voraussichtliche Behebung | Fehler                                                                    | Status                       |
-|------------------------------------------------------------------|-------------------|-----------------------|---------------------------------------------------------------------------|------------------------------|
-| TED Produktion API                                               | 14. Dezember 2026 | Seitens TED liegen keine Angaben vor | Die Einlieferung an TED ist derzeit beeinträchtigt                        | Behoben am 15.12.2026        |
-| RSS Feed Schnittstelle - https://service.bund.de/ausschreibungen | 7. Dezember 2026  | Derzeit nicht bekannt | RSS Feed Schittstelle ist nicht erreichbar                                | In Arbeit                    |
-| TED Preview                                                      | 27. November 2026 | Seitens TED liegen keine Angaben vor | Die Stoppfunktion ist derzeit beeinträchtigt                              | Behoben am 01.12.2026        |
-| TED Preview                                                      | 16. November 2026 | Seitens TED liegen keine Angaben vor | Außer Betrieb                                                             | Behoben am 27.11.2026        |
-| Produktion: OpenData API des Bekanntmachungsservices             | 06. November 2026 | 10. November 2026     | Infrastrukturstörung: Der tägliche Datenexport ist derzeit beeinträchtigt | Behoben am 11. November 2026 |
+| System       | vorhanden seit | voraussichtliche Behebung | Fehler | Status                  |
+|--------------|----------------|----------------------------|--------|-------------------------|
+|--------------|----------------|----------------------------|--------|-------------------------|
 
 ## Hinweise
 
@@ -35,9 +28,14 @@ Die Preview-Umgebung ist ausschließlich zwischen 06:00 bis 20:00 Uhr erreichbar
 
 ## Vergangene Wartungsfenster oder Störungen der letzten Monate
 
-| Umgebung                                                 | System                                               | Datum               | Zeit                  | Kommentar                                                                                                                                                                               |
-|----------------------------------------------------------|------------------------------------------------------|---------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Produktion und Staging                                   | DÖE | 24/25. Oktober 2026 | 07:00-12:00 | Quartalswartungen inkl. Zeitumstellung |
-| Produktion | Bekanntmachungsservice und Vermittlungsdienst | 19/20. Oktober 2026 |           | Infrastrukturstörung |
-| Preview und Staging                                      | DÖE exkl. BKMS | 07. September 2026  | 10:00-11:00 | Wartungsarbeiten beim DÖE: Sollte es nach den Wartungsarbeiten zu einem 401 Unauthorized kommen, bitte einen neuen Access Token anfordern bzw. die Anmeldung/Token-Aktualisierung erneut durchführen. |
-| Produktion                                               | TED Publication API                                  | 27. August 2026     | 06:30-09:30           | Wartungsarbeiten bei TED: Publication API in der produktiven Umgebung wird vorübergehend nicht verfügbar sein                                                                           |
+| Umgebung                | System              | Datum      | Zeit              | Kommentar           |
+|-------------------------|---------------------|------------|-------------------|---------------------|
+| Produktion | Vermittlungsdienst, eSender-Hub und alle Validatoren | 16. April 2026 | KW 19 2026 | Aktuell kann es in Einzelfällen zu Ablehnungen bei der Übermittlung an TED kommen. Die Validierung der Regel BR-BT-00720-0048 (BT-720-Tender) weicht derzeit von der TED-Validierung ab |
+| Produktion | DÖE exkl. Bekanntmachungsservice | 20. Mai 2026 | 16:00 - 20:00 | Wartungsarbeiten: Alle produktiven Anwendungen sowie deren APIs sind vorübergehend nicht verfügbar. |
+| Produktion | TED API | 28. April 2026 | 07:00-09:00 | Wartungsarbeiten: Alle TED-APIs in den produktiven Umgebungen werden vorübergehend nicht verfügbar sein |
+| Produktion | TED API | 23. April 2026 | 07:00-09:00 |Wartungsarbeiten: Alle TED-APIs in produktiven Umgebungen können von Störungen betroffen sein |
+| TED Publication API - Produktion | Alle TED Apps und deren APIs | 18. März 2026 | 13:50 Uhr - 16:00 Uhr | Übermittlung der Bekanntmachungen ist aktuell gestört - Behoben seitens TED |
+| Produktion | Alle TED Apps und deren APIs | 23. Februar 2026 | 07:00-09:00 | Wartungsarbeiten: Alle TED-Anwendungen in produktiven Umgebungen sowie deren APIs können von Störungen betroffen sein |
+| Produktion | Alle TED Apps und deren APIs | 19. Februar 2026 | 07:00-09:00 | Wartungsarbeiten: Alle TED-Anwendungen in produktiven Umgebungen sowie deren APIs werden nicht verfügbar |
+| Produktion | Alle TED Apps und deren APIs | 30. Januar 2026 | 06:45-09:00 | Wartungsarbeiten: Alle TED-Anwendungen in produktiven Umgebungen sowie deren APIs werden nicht verfügbar |
+| Produktion | Alle TED Apps und deren APIs | 07. Januar 2026 | 07:00-09:00 | Wartungsarbeiten: Alle TED-Anwendungen in produktiven Umgebungen sowie deren APIs können von Störungen betroffen sein 
