@@ -28,3 +28,4 @@ Wir stellen Ihnen auch einen [Online-Validator](https://validator.ozg-vermittlun
 ### Validierungs-Blacklist
 
 Durch das nationale Tailoring entstehen Unterschiede zwischen EU-weit und national gültigen Werten, wie dieses beispielsweise bei Codelisten und der customizationID der Fall ist. Deshalb müssen bestimmte EU-Regeln übersprungen werden, um nach deutschem Tailoring valide Dokumente zu überprüfen. Die aktuelle Liste der ignorierten Regeln befindet sich hier: [KoSIT-Repository für den deutschen eForms-Standard](https://projekte.kosit.org/eforms/eforms-de-schematron/-/blob/v0.9.4/src/main/ted-excluded-rules.txt)
+
